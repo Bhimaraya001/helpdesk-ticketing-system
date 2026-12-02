@@ -54,6 +54,16 @@ The application follows a client-server architecture.
 4. PostgreSQL stores user information and support ticket records.
 5. Role-based authorization controls access to customer and admin functionalities.
 
+<img width="464" height="519" alt="image" src="https://github.com/user-attachments/assets/8b1afa93-33f8-49d6-bb4e-f17b3d196070" />
+
+<img width="477" height="576" alt="image" src="https://github.com/user-attachments/assets/5b68211e-1b4c-4e8c-96e5-044fd8b1881d" />
+
+<img width="1061" height="576" alt="image" src="https://github.com/user-attachments/assets/cb7f6915-a9af-4eca-ac53-ad6eb2a12376" />
+
+<img width="673" height="578" alt="image" src="https://github.com/user-attachments/assets/c5b844d4-59a4-49f7-9aa3-66ef04660619" />
+
+<img width="996" height="683" alt="image" src="https://github.com/user-attachments/assets/82cb6daf-626b-40e7-99be-ef87104c3fb1" />
+
 ## 📂 Project Structure
 
 ```text
